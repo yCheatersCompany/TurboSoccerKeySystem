@@ -4,21 +4,20 @@ Painel para **Turbo Soccer** (Roblox). Predição de bola, ESP, bot Nexto, auto-
 
 ## Instalar
 
-Cole no executor:
-
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/SEU-USUARIO/turbo-soccer/main/TurboSoccer.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/yCheatersCompany/TurboSoccerKeySystem/main/TurboSoccer.lua"))()
 ```
 
-A janela de licença abre. Clique em **Copiar link da key**, conclua o checkpoint no
-navegador e cole a key em **SUA KEY** → **ATIVAR**.
+A janela de licença abre. Clique em **Copiar link da key**, conclua o checkpoint
+no navegador e cole a key em **SUA KEY** → **ATIVAR**.
 
-A key fica salva em `TurboPanel/license.json` e é revalidada sozinha na próxima sessão.
+A key fica salva em `TurboPanel/license.json` e é revalidada sozinha na próxima
+sessão — você não digita de novo.
 
 ## Requisitos
 
 - Executor com `loadstring`, `Drawing`, `request`, `getconnections`, `writefile`
-- HWID fixo: a key trava na primeira máquina que a usar
+- A key trava na primeira máquina que a usar (HWID)
 
 ## Controles
 
@@ -29,9 +28,9 @@ A key fica salva em `TurboPanel/license.json` e é revalidada sozinha na próxim
 
 ## Problemas comuns
 
-| Sintoma | Causa |
+| Mensagem | Causa |
 |---|---|
-| `key invalida` | key expirada, já usada em outro PC, ou digitada com espaço |
+| `key invalida ou expirada` | key expirada, usada em outro PC, ou com espaço |
 | `key sem acesso a este script` | key de outro produto |
 | `versao X disponivel — atualize` | build antigo, pegue o loadstring novo |
 | `em manutencao` | desligado temporariamente |
